@@ -110,6 +110,7 @@ Captured from an iPhone 17 Pro Max simulator (1320 x 2868 px, the 6.9-inch size)
 1. `01-idle.png`: the Locate orb.
 2. `02-green.png`: a green result (Philadelphia, 19103).
 3. `03-yellow.png`: a yellow result with its explanation (Chicago, 60614).
-4. `04-about.png`: data sources and privacy.
+4. `04-saved.png`: the saved-locations list.
+5. `05-about.png`: data sources and privacy.
 
-Results reflect the live data at the time of capture. Re-capture before submission if the data refresh or scoring changes.
+Results reflect the live data at the time of capture. Re-capture before submission if the data refresh, scoring, or layout changes.
