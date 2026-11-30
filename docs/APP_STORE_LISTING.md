@@ -79,6 +79,14 @@ Health & Fitness is deliberately avoided: it invites closer health-claim review,
 
 Answer "None" or "No" to every content question (no violence, no mature themes, no gambling, no user-generated content, no web browsing, no unrestricted web access). Expected rating: **4+**. For "Medical or health information", answer that the app does not provide medical or treatment advice: it summarizes public regulatory records.
 
+## Content rights
+
+Answer **Yes**, the app shows third-party content, and confirm that the necessary rights are held: EPA records are US government works in the public domain (retrieved through WaterViolations.org, which asks for a link back), and GeoNames postal data is licensed CC BY 4.0. Both are credited in the About screen (see [NOTICE.md](../NOTICE.md)).
+
+## Pricing
+
+Free, all countries and regions.
+
 ## App Privacy ("nutrition label")
 
 - Data collected: **Coarse Location** (the ZIP code).
