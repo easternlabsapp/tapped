@@ -30,8 +30,8 @@ Tapped tells you, at a glance, what public EPA records say about the tap water w
 Tap Locate, or type a ZIP code. Tapped finds the water system for the area and shows a clear result:
 
 • Green: no health-based violations began in the last 12 months of EPA data, and none are open.
-• Yellow: a recent health-based violation, a long-running one that is still open, or repeated paperwork violations.
-• Red: an urgent health-based violation, such as bacteria, nitrate, or a treatment failure, is open.
+• Yellow: a recent health-based violation, an older one still on record as open, or open or repeated paperwork violations.
+• Red: an urgent health-based violation, such as bacteria, nitrate, or a treatment failure, began in the last 12 months of EPA data and is still open.
 
 Every result includes a short plain-language summary, the name of the water system, how many people it serves, and a link to its public record so you can read the source yourself.
 
@@ -98,11 +98,36 @@ Free, all countries and regions.
 ## App Review notes
 
 ```
-Tapped needs no sign-in. To test:
-1. Tap "Locate" and allow location access, or type a ZIP code such as 21231 (Baltimore, MD) or 60601 (Chicago, IL) and tap the arrow.
-2. The app shows a green, yellow, or red result, a plain-language summary, the water system, and a link to its public EPA record.
+A screen recording from a physical iPhone, starting at app launch, is attached.
 
-The app summarizes public EPA drinking-water compliance records. It does not perform water tests and states in each result that it is not a guarantee of safety. Location is used once, on the device, to find a ZIP code; only the ZIP code is sent to our API (hosted on Cloudflare Workers). Privacy policy: https://easternlabs.app/tapped/privacy. Contact: support@easternlabs.app.
+PURPOSE AND AUDIENCE
+Public drinking-water compliance records are hard to find and read. Tapped shows, for a US ZIP code, what EPA records say about the local water system: a green, yellow, or red status, a plain-language summary, and a link to the public record. It is for travelers, people who have recently moved, and residents curious about their tap water. It does not test water and does not claim water is safe; results carry a not-a-guarantee disclaimer.
+
+HOW TO USE (no account, login, or sample files needed)
+1. Tap "Locate" and allow location access, or type a ZIP code and tap the arrow. Samples: 21231 (Baltimore, MD), 60601 (Chicago, IL).
+2. Read the status, summary, and water system. "View EPA record" opens the source.
+3. Tap the star beside a place name to save it. The star at top left lists saved places.
+4. The info button at top right shows data sources and privacy details.
+The app has no accounts, user-generated content, purchases, subscriptions, or ads.
+
+EXTERNAL SERVICES
+- Our own API on Cloudflare Workers with Workers KV for caching.
+- US EPA Safe Drinking Water Information System records, retrieved through WaterViolations.org.
+- GeoNames postal code data.
+- Apple Core Location and CLGeocoder, to convert between location and ZIP code.
+No authentication, payment, analytics, advertising, or AI services are used.
+
+PRIVACY
+Location is converted to a ZIP code with Apple's geocoder. Only the 5-digit ZIP code is sent to our API. Saved places stay on the device.
+
+REGIONAL DIFFERENCES
+The app behaves the same in every region. Its records cover US locations only; a location outside the US shows a "Not covered yet" message.
+
+REGULATED INDUSTRY AND THIRD-PARTY MATERIAL
+Tapped is not in a highly regulated industry and gives no medical advice. EPA records are US government works in the public domain; WaterViolations.org asks for a link back, which the app provides. GeoNames data is licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) and credited in the app. Tapped is not affiliated with or endorsed by the EPA.
+
+Privacy policy: https://easternlabs.app/tapped/privacy
+Contact: support@easternlabs.app
 ```
 
 ## What's New (first release)
